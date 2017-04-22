@@ -1,3 +1,4 @@
 * [Home]()
-* [Tips and Tricks](Tips-and-Tricks)
-  * [TODO]()
+* Usage guide
+  * [Tips and Tricks](Tips-and-Tricks)
+    * [TODO]()
