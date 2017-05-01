@@ -29,7 +29,9 @@ The bottom of the Front page allows you to interact with teams and add more to s
     * The pink plus button
         * Adds a team to scout
     * Each team gets its own row on the page
-        * The plus button to the right of each team adds a new entry for the team to be scouted with
+        * The plus button to the right of each team will bring you to the team page and adds a new entry for the team to 
+          be scouted with
+        * Clicking on a team will bring you to the team page where it can be scouted
 
 Exporting <img src="http://i.imgur.com/J0sOq6m.png" width="25">
 
