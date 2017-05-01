@@ -1,5 +1,5 @@
-<img src="http://i.imgur.com/wnxCljg.png" width="400">
-<img src="http://i.imgur.com/3f8qwed.png" width="400">
+<img src="http://i.imgur.com/wnxCljg.png" width="250">
+<img src="http://i.imgur.com/3f8qwed.png" width="250">
 
 As seen above is the front page for Robot Scouter. This is the page that shows when the app is launched. The first picture is logged in, the second one is not.
 
