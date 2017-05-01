@@ -1,5 +1,4 @@
-Changelog
-=========
+### Changelog
 
 Changelog for 1.1.2
 
