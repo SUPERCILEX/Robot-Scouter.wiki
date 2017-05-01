@@ -1,5 +1,3 @@
-### Changelog
-
 Changelog for 1.1.2
 
 	* RS v1.1.2 comes with several enhancements that should improve the spreadsheet exporting experience:
