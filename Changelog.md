@@ -10,7 +10,7 @@ Changelog for 1.1.2
 	* The usual round of bug fixes mostly centered around spreadsheet exporting:
 	
 		* Fixed bug where the main average sheet would sometimes show 10000% instead of 100% for a TRUE/FALSE value
-		* Fixed bug where starting several exports in a row would result in wonky notification behavior (more detailed explanation here:`17c3382 <https://github.com/SUPERCILEX/Robot-Scouter/commit/17c338228326ff01a9256d3233008959f4b847a4>`_)
+		* Fixed bug where starting several exports in a row would result in wonky notification behavior (more detailed explanation here: [17c3382](https://github.com/SUPERCILEX/Robot-Scouter/commit/17c338228326ff01a9256d3233008959f4b847a4)
 		* Fixed issues related to previous exporting crashes when exporting new data
 		* Fixed share "Call To Action" button still using hard-coded 2521 - SERT value instead of the actual name of the team being imported
 		* Fixed team media year not being updated correctly
@@ -72,7 +72,7 @@ Changelog for 1.0.3
 	
 Changelog for 1.0.2
 
-	* Fixed bug introduced in `d3a349b <https://github.com/SUPERCILEX/Robot-Scouter/commit/d3a349b08ccdce4ff31b4912ca5e6db37fbcf9fa>`_ where the db writes wouldn't occur for some reason.
+	* Fixed bug introduced in [d3a349b](https://github.com/SUPERCILEX/Robot-Scouter/commit/d3a349b08ccdce4ff31b4912ca5e6db37fbcf9fa) where the db writes wouldn't occur for some reason.
 	
 Changelog for 1.0.1
 
