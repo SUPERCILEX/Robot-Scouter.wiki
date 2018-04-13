@@ -4,4 +4,3 @@
     * [TODO]()
   * [Front Page](Front-Page)
   * [Spreadsheet](Spreadsheet)
-* [Changelog](Changelog)
